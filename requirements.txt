@@ -2,7 +2,8 @@ requests
 beautifulsoup4
 streamlit
 numpy
+pandas
+matplotlib
 Pillow
-flask
 keras~=2.6.0
 tensorflow~=2.6.0

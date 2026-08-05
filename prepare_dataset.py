@@ -34,7 +34,7 @@ for food in food_dirs:
     dest = os.path.join(validation_path_food,image)
     shutil.copyfile(src, dest)   
   for image in food_images[10:]:
-    src_path = original_dir+'/'+foodd
+    src_path = original_dir+'/'+food
     src = os.path.join(src_path, image)
     dest = os.path.join(train_path_food,image)
     shutil.copyfile(src, dest)

@@ -6,7 +6,7 @@ from keras.models import load_model
 import requests
 from bs4 import BeautifulSoup
 
-model = load_model('/Users/indiguana/Fruit_Vegetable_Recognition/JH.h5')
+model = load_model('JH.h5')
 labels_swap = {'apple': 0, 'banana': 1, 'beetroot': 2, 'bell pepper': 3, 'burger': 4, 'butter_naan': 5, 'cabbage': 6, 'capsicum': 7, 'carrot': 8, 'cauliflower': 9, 'chai': 10, 'chapati': 11, 'chilli pepper': 12, 'chole_bhature': 13, 'corn': 14, 'cucumber': 15, 'dal_makhani': 16, 'dhokla': 17, 'eggplant': 18, 'fried_rice': 19, 'garlic': 20, 'ginger': 21, 'grapes': 22, 'idli': 23, 'jalebi': 24, 'jalepeno': 25, 'kaathi_rolls': 26, 'kadai_paneer': 27, 'kiwi': 28, 'kulfi': 29, 'lemon': 30, 'lettuce': 31, 'mango': 32, 'masala_dosa': 33, 'momos': 34, 'onion': 35, 'orange': 36, 'paani_puri': 37, 'pakode': 38, 'paprika': 39, 'pav_bhaji': 40, 'pear': 41, 'peas': 42, 'pineapple': 43, 'pizza': 44, 'pomegranate': 45, 'potato': 46, 'raddish': 47, 'samosa': 48, 'soy beans': 49, 'spinach': 50, 'sweetcorn': 51, 'sweetpotato': 52, 'tomato': 53, 'turnip': 54, 'watermelon': 55}
 
 labels = {v: k for k, v in labels_swap.items()}
